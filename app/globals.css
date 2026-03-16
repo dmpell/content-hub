@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --color-teal-950: #0a2f2f;
+  --color-teal-900: #0d3d3d;
+  --color-teal-800: #115e5e;
+  --color-teal-700: #157a7a;
+  --color-teal-600: #1a9696;
+  --color-teal-500: #20b2aa;
+  --color-teal-400: #4dc9c0;
+  --color-teal-300: #7ad9d2;
+  --color-teal-200: #a8e8e3;
+  --color-teal-100: #d4f4f1;
+  --color-teal-50: #edfaf8;
+
+  --color-orange-600: #d97706;
+  --color-orange-500: #f59e0b;
+  --color-orange-400: #fbbf24;
+  --color-orange-100: #fef3c7;
+
+  --color-neutral-950: #0a0a0a;
+  --color-neutral-900: #171717;
+  --color-neutral-800: #262626;
+  --color-neutral-700: #404040;
+  --color-neutral-600: #525252;
+  --color-neutral-500: #737373;
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-50: #fafafa;
+
+  --color-red-600: #dc2626;
+  --color-green-600: #16a34a;
+}
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: var(--color-neutral-900);
+
+  --color-brand-primary: var(--color-teal-800);
+  --color-brand-dark: var(--color-teal-950);
+  --color-brand-medium: var(--color-teal-600);
+  --color-brand-light: var(--color-teal-100);
+  --color-brand-surface: var(--color-teal-50);
+
+  --color-accent: var(--color-orange-500);
+  --color-accent-hover: var(--color-orange-600);
+  --color-accent-light: var(--color-orange-100);
+
+  --color-surface-primary: #ffffff;
+  --color-surface-secondary: var(--color-neutral-50);
+  --color-surface-tertiary: var(--color-neutral-100);
+
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-tertiary: var(--color-neutral-500);
+  --color-text-inverse: #ffffff;
+
+  --color-border-default: var(--color-neutral-200);
+  --color-border-light: var(--color-neutral-100);
+
+  --color-positive: var(--color-green-600);
+  --color-negative: var(--color-red-600);
+
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", monospace;
+}
+
+body {
+  background: var(--color-surface-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.prose h2 { margin-top: 2em; margin-bottom: 0.75em; }
+.prose h3 { margin-top: 1.5em; margin-bottom: 0.5em; }
+.prose p { margin-bottom: 1.25em; line-height: 1.7; }
+.prose ul, .prose ol { margin-bottom: 1.25em; padding-left: 1.5em; }
+.prose li { margin-bottom: 0.5em; line-height: 1.7; }
+.prose blockquote {
+  border-left: 3px solid var(--color-brand-primary);
+  padding-left: 1em;
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-teal-600);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+  h1 { font-size: 2rem !important; }
+  h2 { font-size: 1.5rem !important; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
